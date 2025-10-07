@@ -1,0 +1,361 @@
+body{background-image: linear-gradient(90deg, rgb(90, 137, 90),rgb(50, 105, 70),rgb(182, 169, 69),rgb(142, 206, 3));
+background-repeat: no-repeat;
+background-size: cover;
+color: aliceblue;
+font-family: sans-serif;}
+
+.logo {font-size: 20px;
+color: aliceblue;
+margin: 10px;
+margin-top: 40px;}
+
+.ilog{ height: 10px;
+width: 15px;
+margin-top: 30px;
+}
+
+.a {
+    height: 100px;
+    width: 70%;
+    display: flex;
+    margin-left: 15%;
+    background-color: transparent;
+
+ position: absolutes;}
+
+ul {
+    list-style: none;
+}
+
+li {
+    float: left;
+    padding: 20px 40px 30px 20px ;
+    color: aliceblue;
+    
+}
+.btn{display: flex;
+margin-left: 95%;
+bottom: 50px; 
+background-color: transparent;
+position: relative;
+border: 1px solid white;
+border-radius: 30px;
+color: aliceblue;
+width: 70px;
+}
+.big{
+    height: 400px;
+    width: 80%;
+
+}
+.main1{ 
+    height: 400px;
+    width: 40%;
+    margin-left: 10%;
+    position: absolute;
+}
+
+.a1{ height: 90px;
+    width:70%;
+    position: relative;
+    margin-left: 20%;
+
+}
+.main2{ text-align: right;
+ height: 400px;
+width: 50%;
+margin-left: 45%;
+}
+h5{ text-align: right; 
+margin-top: 40px;
+color: aliceblue;
+margin-left: 55%;
+
+}
+
+.hero{ text-align: center;
+ color: white;
+ margin-left: 65%;
+ font-size: 50px;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ font-weight: 800;
+ line-height: 50px;
+
+}
+.para{ margin-left:65%;
+text-align: left; 
+color: aliceblue}
+.btna{ 
+    background-color: red;
+    color: aliceblue;
+    text-align: center;
+    border: none;
+    padding: 10px
+}
+.btnb{ 
+    background-color: transparent;
+border: 2px solid white;
+ color: white;}
+ .heading{ text-align: center;
+color: white;
+ margin-top: 40px;
+ }
+ .cat{
+    display: flex;
+
+     margin-top: 30px;
+     height: 250px;
+     width: 80%;
+     margin-left: 10%;
+ }
+ .box{
+    height: 200px;
+    width: 150px;
+margin-left: 15%;
+;
+}
+ .bi{ width: 150px;
+height: 150px;
+margin-top: 40px;
+ display: flex;}
+
+.spa{color: aliceblue;
+    text-align: center;
+}
+h6{
+    text-align: left;
+ color: aliceblue;
+ margin-bottom: -15px;
+font-size: 24px;
+ font-family: sans-serif;
+}
+.new_item{
+    text-align: center;
+}
+.about{
+    height: 500px;
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 8rem;
+    color: white;
+    font-family:   sans-serif;
+    display: flex;
+ 
+    
+} 
+.about_d{ width: 40%;
+    height: 300px;
+position: absolute;
+margin-left: 15%;
+ margin-top: 50px;}
+.abbi{
+    height: 400px;
+    width: 500px;
+    text-align: center;
+    margin-left: 350px;
+    margin-top: 40px;
+    margin-right: 60px;
+    
+}
+.abi{
+    height: 400px;
+    width: 350px;
+    
+}
+ .abtn{ height: 40px ;
+    color: aliceblue;
+    padding: 20px;
+     background-color: red;
+    padding: 10px;
+border: none;
+position: relative; }
+
+.focusboxes{
+    height: 500px;
+    width: 80%;
+    display: flex;
+    margin-left: 20%;
+     gap: 70px;
+}
+ .fb1{
+     height: 250px;
+     width: 200px;
+      background-image: linear-gradient( 45deg, green,gray,rgb(118, 95, 52));
+      margin-top: 90px;
+      border-radius: 20px;
+    }
+ .toffee{height: 160px;
+padding-left: 30px;
+width: 150px ;
+ margin-top: -20px;}
+
+
+.bone{height: 120px;
+padding-left: 20px;
+width: 150px ;
+}
+.doll{height: 120px;
+padding-left: 20px;
+width: 150px ;
+}
+.focusboxes1{
+    height: 500px;
+    width: 80%;
+    display: flex;
+    margin-left: 20%;
+     gap: 70px;
+     margin-top: -80px;
+     border-radius: 20px;
+}
+.candy{height: 120px;
+padding-left: 20px;
+width: 150px ;
+margin-top: 30px;
+}
+.pumpkin{height: 120px;
+padding-left: 20px;
+width: 150px ;
+margin-top: 30px;
+}
+.ghost{height: 120px;
+width: 150px ;
+margin :20px;
+}
+
+.discount{
+    height: 200px;
+    width: 70%;
+    margin-left: 15%;
+    background-image: linear-gradient( 45deg, green,gray,rgb(118, 95, 52));
+    border: none;
+    border-radius: 20px;
+    display:flex ;
+   }
+.disi{
+    height: 150px;
+    width: 300px;
+
+    padding-left: 40px;
+
+}
+    .dio{
+       text-align: center;
+       font-size: 20px;
+       margin-left: 100px;
+       font-family: sans-serif;
+       color: aliceblue;
+    padding-top: 50px;}
+    .dbtn{
+    height: 50px;
+    width: 70px;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+    background-color: red;
+    margin-top: 130px;
+    margin-left: -40px;
+    }
+    h4{
+        text-align: center;
+        font-size: 24px;
+        color: aliceblue;
+        margin-top: 130px;
+        font-family: sans-serif;
+
+    }
+    .focusboxes2{
+    height: 300px;
+    width: 80%;
+    display: flex;
+    margin-left: 20%;
+     gap: 70px;
+     margin-top: -80px;
+     border-radius: 20px;
+}
+.letter{ text-align: center;
+margin-top: 70px;
+font-size: 24px;
+font-family: sans-serif;
+color: aliceblue;}
+.lastbox{ width: 30%;
+height: 100px;
+  background-image: linear-gradient( 45deg, green,gray,rgb(118, 95, 52));
+margin-left: 35%;
+border-radius: 20px;
+margin-top: 100px;
+display: flex;}
+.teaser{
+    font-size: 10px;
+    color: aliceblue;
+    padding-top: 40px;
+    padding-left: 30px;
+}
+.tbtn{
+    color: aliceblue;
+    background-color: red;
+    height: 40px;
+    width: 70px;
+    border: none;
+    margin: 40px;
+    margin-left: 100px;
+   border-radius: 10px;}
+.fi1{
+    height: 250px;
+    width: 150px;
+    display: flex;
+}
+.footer{
+    height: 400px;
+    width: 100%;
+    margin-top: 60px;
+    display: flex;
+
+margin-bottom: 0%;}
+.fii{
+    height: 30px;
+    width: 30px;
+}
+.fl{display: flex; 
+    align-items: center;
+    column-gap: 10px ;
+    color: aliceblue;
+    text-decoration: none;
+
+}
+.fd{    margin-bottom: 40px}
+.fs{
+    display: flex;
+    column-gap: 10px;
+}
+.fsl{
+    display: inline-flex;
+padding: 10px;
+ border-radius: 10px;}
+ .fsl:hover{
+    background-image:linear-gradient(45deg, green,gray,rgb(118, 95, 52)) ;
+ }
+ .ft{
+     margin-bottom: 40px; }
+ .ftls{
+    display: grid;
+ 
+ }
+ .ftl{
+    font-size: small;
+    color: aliceblue;
+    transition: .3s;
+    text-decoration: none;
+
+ }
+ .ftl:hover{
+    color: rgb(10, 80, 80);
+
+ }
+ .ft,.ftls,.ftl{
+    margin-left: 80px;
+  }
+  .ft{
+   margin-left: 170px;
+  }
+ 
